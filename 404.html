@@ -1,0 +1,22 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Redirecting…</title>
+<script>
+  (function () {
+    var path = location.pathname;                 
+    var search = location.search || "";
+    var hash = location.hash || "";
+    var oldBase = "/loggifly/";
+    var newBase = "/LoggiFly/";
+
+    if (path.toLowerCase().startsWith(oldBase.toLowerCase())) {
+      var rest = path.slice(oldBase.length);      
+      var target = "https://clemcer.github.io" + newBase + rest + search + hash;
+      location.replace(target);                   
+    } else {
+      // Optional: Zur Startseite
+      // location.replace("https://username.github.io/");
+      document.write("Not found");
+    }
+  })();
+</script>
